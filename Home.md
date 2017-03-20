@@ -8,7 +8,7 @@
 
 #### Assumption: z: 3 & scale: x: 0.001 y: 0.001
 
-#### Testing: z: 2-3 & scale: x: 0.001 y: 0.001
+#### Testing: z: 2 & scale: x: 0.001 y: 0.001
 
 ### 2. How to let the canvas always in the front?
 
