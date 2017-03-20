@@ -12,6 +12,6 @@
 
 ### 2. How to let the canvas always in the front?
 
-#### Assumption: 
+#### Assumption: [Reference](http://answers.unity3d.com/questions/878667/world-space-canvas-on-top-of-everything.html)
 
 #### Testing:
