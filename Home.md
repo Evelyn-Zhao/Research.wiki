@@ -14,4 +14,4 @@
 
 #### Assumption: 1. create two camera, one is for UI, and the other one is for everything excePt UI [Reference](http://answers.unity3d.com/questions/878667/world-space-canvas-on-top-of-everything.html)
 
-#### Testing:
+#### Testing: UI Camera does not have to be the child of Main camera as all cameras have the same positions in the Hololens. I think the internal script gets all cameras in the scenes and render it simultaneously. 
