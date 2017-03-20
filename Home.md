@@ -26,3 +26,4 @@
 
 #### Assumption: 1. the objects can be seen in event camera allow users to interact with.
 
+#### Testing: It does not seem like the culling mask will affect the interaction
