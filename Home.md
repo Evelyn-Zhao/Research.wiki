@@ -4,6 +4,6 @@
 
 ### 1. What is the comfortable distance of canvas?
 
-### Assumption: z:3
+### Assumption: z:3 & scale: x: 0.001 y: 0.001
 
 ### Testing:
