@@ -23,3 +23,6 @@
 #### Testing: UI Camera does not have to be the child of Main camera as all cameras have the same positions in the Hololens. I think the internal script gets all cameras in the scenes and render it simultaneously.
 
 ### 4. Whether the camera could see the UI elements will affect the trigger of UI events?
+
+#### Assumption: 1. the objects can be seen in event camera allow users to interact with.
+
